@@ -126,7 +126,7 @@ function App() {
             <aside>
                 <div className="brand">
                     <Sprout />
-                    <b>AgroRent</b>
+                    <b>UzhavuLink</b>
                 </div>
 
                 <label>DEMO ROLE</label>
@@ -182,7 +182,7 @@ function App() {
                                     ? 'Find the right machine for your field.'
                                     : role === 'Owner'
                                         ? 'Manage your agricultural machinery rentals.'
-                                        : 'Monitor and manage the AgroRent platform.'}
+                                        : 'Monitor and manage the UzhavuLink platform.'}
                             </p>
                         </div>
 
@@ -193,7 +193,7 @@ function App() {
                     {page === 'Dashboard' && role === 'Farmer' && (
                         <>
                             <div className="hero">
-                                <small>WELCOME TO AGRORent</small>
+                                <small>WELCOME TO UzhavuLink</small>
                                 <h2>
                                     The right machine.
                                     <br />
@@ -255,7 +255,7 @@ function App() {
                                 <h2>
                                     Grow your rental
                                     <br />
-                                    <i>business with AgroRent.</i>
+                                    <i>business with UzhavuLink.</i>
                                 </h2>
                                 <p>
                                     List your machines, manage rental requests
@@ -317,7 +317,7 @@ function App() {
                             <div className="hero">
                                 <small>ADMIN CONTROL PANEL</small>
                                 <h2>
-                                    Manage AgroRent.
+                                    Manage UzhavuLink.
                                     <br />
                                     <i>Monitor everything.</i>
                                 </h2>
@@ -671,7 +671,7 @@ function App() {
                     {page === 'Invoices' && (
                         <div className="panel invoice">
                             <FileText />
-                            <h2>AgroRent · Sample Invoice</h2>
+                            <h2>UzhavuLink · Sample Invoice</h2>
                             <p>Invoice No: AGR-2026-001</p>
                             <p>Farmer: Demo Farmer</p>
                             <hr />
@@ -694,7 +694,7 @@ function App() {
                     )}
 
                     <footer>
-                        © 2026 AgroRent · Right Machine. Right Time. Better Farming.
+                        © 2026 UzhavuLink · Right Machine. Right Time. Better Farming.
                         <b>UI Prototype · No Live Transactions</b>
                     </footer>
 
